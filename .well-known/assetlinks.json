@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.eason455.twa",
+      "sha256_cert_fingerprints": [
+        "A6:E8:81:7B:82:AC:97:5F:45:33:76:B7:70:21:2D:93:65:AC:B6:45:1C:3D:9B:36:48:F0:B6:77:5F:6E:AA:E3",
+        "60:5B:94:87:11:49:C6:63:13:15:64:EA:EF:DD:C6:3B:03:A6:39:9B:F7:7C:93:00:3F:13:FD:C8:B6:FA:A7:89"
+      ]
+    }
+  }
+]
